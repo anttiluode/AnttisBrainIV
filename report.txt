@@ -1,0 +1,44 @@
+Block 7       list      transfer    list-pair   transfer-pair
+passive             59.79    53.33    84.17    72.92
+passive_quad        61.46    50.00    85.00    74.17
+passive_mlp         59.17    50.00    80.83    69.58
+linear_order        61.04    51.04    83.33    68.33
+rotated_once        60.00    49.79    79.58    63.33
+order_contrast      59.38    50.00    83.75    57.50
+single_plane        59.58    50.42    76.25    62.08
+Block 15       list      transfer    list-pair   transfer-pair
+passive             89.38    60.42    99.58    77.92
+passive_quad        88.54    57.71    99.17    85.00
+passive_mlp         87.29    51.67    98.33    64.58
+linear_order        88.96    58.75   100.00    80.83
+rotated_once        85.21    50.21    99.58    74.17
+order_contrast      85.62    50.21    99.17    67.08
+single_plane        86.46    53.12    99.17    61.67
+Block 22       list      transfer    list-pair   transfer-pair
+passive             99.38    66.88   100.00    97.92
+passive_quad        99.79    58.75   100.00    94.58
+passive_mlp         99.38    58.75   100.00    86.25
+linear_order        98.96    58.33   100.00    97.08
+rotated_once        98.75    54.17   100.00    82.92
+order_contrast      99.17    55.21   100.00    76.67
+single_plane        99.17    58.13   100.00    84.17
+list       raw%   paired%  signed logit  change    95% pair bootstrap
+base              50.00  35.00  -0.0806  +0.0000 [+0.0000, +0.0000]
+swap_axis         50.00  43.75  -0.0596  +0.0210 [+0.0166, +0.0252]
+away              50.00  27.50  -0.1014  -0.0208 [-0.0250, -0.0164]
+whole_mlp_input   50.00  48.75  -0.0187  +0.0619 [+0.0445, +0.0791]
+random            50.00  36.25  -0.0802  +0.0005 [-0.0116, +0.0116]
+sequence       raw%   paired%  signed logit  change    95% pair bootstrap
+base              50.00  56.25   0.0148  +0.0000 [+0.0000, +0.0000]
+swap_axis         50.00  55.00   0.0154  +0.0007 [+0.0000, +0.0013]
+away              50.00  56.25   0.0141  -0.0007 [-0.0013, -0.0000]
+whole_mlp_input   50.00  61.25   0.0333  +0.0186 [+0.0116, +0.0258]
+random            50.00  53.75   0.0148  +0.0001 [-0.0017, +0.0018]
+Block 22      original   recalibrated    by split
+passive            66.15   76.56 [[75.78125, 78.90625], [52.34375, 78.125], [70.3125, 72.65625]]
+passive_quad       58.33   75.26 [[54.6875, 74.21875], [51.5625, 76.5625], [68.75, 75.0]]
+passive_mlp        59.11   61.46 [[62.5, 62.5], [50.0, 64.0625], [64.84375, 57.8125]]
+linear_order       58.59   72.66 [[73.4375, 72.65625], [50.0, 72.65625], [52.34375, 72.65625]]
+rotated_once       54.43   63.02 [[50.0, 65.625], [50.0, 64.84375], [63.28125, 58.59375]]
+order_contrast     55.21   59.38 [[57.8125, 57.03125], [52.34375, 64.84375], [55.46875, 56.25]]
+single_plane       57.03   64.06 [[54.6875, 62.5], [60.15625, 60.15625], [56.25, 69.53125]]
